@@ -1,0 +1,31 @@
+p{
+    color: black;
+    font-family: Arial;
+    text-align: left;
+}
+body{
+    background-image: url("winterbg.jpg");
+}
+h1{
+    color: white;
+    font-family: Arial
+}
+h2{
+    color: white;
+    font-family: Arial
+}
+li{
+    color: black;
+    font-family: Arial;
+    text-align: left;
+}
+.top{
+    background-color: crimson;
+}
+.bottom{
+    background-color: mediumturquoise;
+}
+i{
+    color: white;
+    font-family: Arial
+}
